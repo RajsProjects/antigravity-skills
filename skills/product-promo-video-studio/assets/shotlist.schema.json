@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/product-promo-video-studio/shotlist.schema.json",
+  "title": "Product Promo Video Shot List",
+  "type": "object",
+  "required": ["project", "delivery", "shots"],
+  "properties": {
+    "project": {
+      "type": "object",
+      "required": ["product_name", "concept", "objective"],
+      "properties": {
+        "product_name": {"type": "string", "minLength": 1},
+        "category": {"type": "string"},
+        "concept": {"type": "string", "minLength": 1},
+        "objective": {"type": "string", "minLength": 1},
+        "audience": {"type": "string"},
+        "approved_claims": {"type": "array", "items": {"type": "string"}},
+        "brand_constraints": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "delivery": {
+      "type": "object",
+      "required": ["aspect_ratio", "width", "height", "fps", "target_duration_seconds"],
+      "properties": {
+        "aspect_ratio": {"type": "string", "enum": ["9:16", "16:9", "1:1", "4:5", "custom"]},
+        "width": {"type": "integer", "minimum": 1},
+        "height": {"type": "integer", "minimum": 1},
+        "fps": {"type": "number", "exclusiveMinimum": 0},
+        "target_duration_seconds": {"type": "number", "exclusiveMinimum": 0},
+        "platform": {"type": "string"},
+        "language": {"type": "string"},
+        "captions": {"type": "boolean", "default": false}
+      },
+      "additionalProperties": false
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "purpose", "duration_seconds", "message", "product_action", "framing", "camera", "visuals", "graphics", "generation_method", "continuity_constraints"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^S[0-9]{2,3}$"},
+          "purpose": {"type": "string"},
+          "duration_seconds": {"type": "number", "exclusiveMinimum": 0},
+          "message": {"type": "string"},
+          "product_action": {"type": "string"},
+          "framing": {"type": "string"},
+          "camera": {
+            "type": "object",
+            "required": ["move", "start_frame", "end_frame", "speed", "focus_target"],
+            "properties": {
+              "move": {"type": "string"},
+              "direction": {"type": "string"},
+              "magnitude": {"type": "string"},
+              "start_frame": {"type": "string"},
+              "end_frame": {"type": "string"},
+              "speed": {"type": "string", "enum": ["slow", "measured", "energetic"]},
+              "easing": {"type": "string"},
+              "focus_target": {"type": "string"}
+            },
+            "additionalProperties": false
+          },
+          "visuals": {"type": "string"},
+          "lighting": {"type": "string"},
+          "graphics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["type", "copy", "placement", "timing"],
+              "properties": {
+                "type": {"type": "string"},
+                "copy": {"type": "string"},
+                "placement": {"type": "string"},
+                "timing": {"type": "string"},
+                "animation": {"type": "string"}
+              },
+              "additionalProperties": false
+            }
+          },
+          "transition_in": {"type": "string"},
+          "transition_out": {"type": "string"},
+          "sound_cue": {"type": "string"},
+          "generation_method": {"type": "string", "enum": ["supplied-footage", "text-to-video", "image-to-video", "still-plus-compositing", "hybrid"]},
+          "continuity_constraints": {"type": "array", "items": {"type": "string"}},
+          "prompt": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,28 @@
+# Local distribution archives and handbooks (kept out of git)
+*.pdf
+*.zip
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Python / Node caches and build outputs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.log
