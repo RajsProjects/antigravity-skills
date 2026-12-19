@@ -2,9 +2,14 @@
 *.pdf
 *.zip
 
-# Temporary promo-video QC/preview renders
+# Temporary promo-video QC/preview renders and large local media binaries
+# (final MP4/thumbnail are distributed via GitHub Releases to keep clones fast)
 promo-video/qc/
 promo-video/qc_brown/
+promo-video/renders/*.mp4
+promo-video/renders/*.png
+promo-video/assets/audio/*.wav
+promo-video/assets/plates/*.png
 
 # Environment and secrets
 .env

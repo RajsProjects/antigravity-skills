@@ -12,9 +12,9 @@ A collection of reusable [Agent Skills](https://agentskills.io/home) for **Googl
 
 A 24-second 1080p launch promo created with `product-promo-video-studio` (brown, cream, and black theme; generated text-free keyframe plates, 2.5D motion compositing, deterministic typography, synthesized stereo audio, and FFmpeg encoding):
 
-[![Product Promo Video Studio Launch Promo](promo-video/renders/thumbnail_1080p.png)](promo-video/renders/product_promo_video_studio_launch_1080p.mp4)
+[![Product Promo Video Studio Launch Promo](https://github.com/RajsProjects/antigravity-skills/releases/download/promo-v1/thumbnail_1080p.png)](https://github.com/RajsProjects/antigravity-skills/releases/tag/promo-v1)
 
-Editable source files live in [`promo-video/`](promo-video/) (`creative-brief.md`, `shotlist.json`, `build_promo.py`, `audio_synth.py`, and `generation-manifest.json`).
+Editable source files live in [`promo-video/`](promo-video/) (`creative-brief.md`, `shotlist.json`, `build_promo.py`, `audio_synth.py`, and `generation-manifest.json`). Final video binaries and poster thumbnails are hosted on the [`promo-v1` release](https://github.com/RajsProjects/antigravity-skills/releases/tag/promo-v1).
 
 ## Installation
 
