@@ -1,0 +1,313 @@
+{
+  "project": {
+    "product_name": "product-promo-video-studio",
+    "category": "Digital developer & creative workflow skill",
+    "concept": "From unguided prompting to cinema-grade direction: an Antigravity skill that enforces structured shot lists, deliberate camera moves, deterministic post-production graphics, and verified renders.",
+    "objective": "Showcase product-promo-video-studio capabilities, package architecture, and one-command installation from RajsProjects/antigravity-skills.",
+    "audience": "Google Antigravity users, developers, and indie creators producing product launch videos.",
+    "approved_claims": [
+      "Includes SKILL.md, 5 reference playbooks, JSON Schema Draft 2020-12 shotlist, and an illustrative example",
+      "Enforces creative brief and time-coded shot list before generation",
+      "Uses deterministic post-production for brand copy, logos, and CTA overlays",
+      "Verifies rendered frames, audio levels, codecs, and safe zones before delivery",
+      "Install via npx skills add RajsProjects/antigravity-skills --skill product-promo-video-studio -a antigravity -g"
+    ],
+    "brand_constraints": [
+      "Keep all generated background plates strictly text-free",
+      "Render all copy, paths, schemas, and commands deterministically in post-production",
+      "Use the brown (#92623E / #C49264), cream (#F5ECDC / #E8D4B4), and obsidian black (#0E0A08) palette",
+      "Do not invent install counts, benchmarks, or unverified claims",
+      "Label pipeline honestly as generated keyframe plates plus 2.5D compositing and deterministic graphics"
+    ]
+  },
+  "delivery": {
+    "aspect_ratio": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "target_duration_seconds": 24,
+    "platform": "YouTube, GitHub README, and landing page hero",
+    "language": "English",
+    "captions": false
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "purpose": "Hook and problem contrast",
+      "duration_seconds": 3.5,
+      "message": "Replace random AI video montages with deliberate commercial direction.",
+      "product_action": "Macro cinema lens glass and light prism catch a controlled sweep of teal and amber reflections.",
+      "framing": "Extreme close-up studio macro with generous upper-left and center-left negative space.",
+      "camera": {
+        "move": "slow push-in",
+        "direction": "forward",
+        "magnitude": "9% optical dolly push-in",
+        "start_frame": "1.00x wide macro lens silhouette",
+        "end_frame": "1.09x tighter lens element with glowing edge rim",
+        "speed": "slow",
+        "easing": "ease-in-out",
+        "focus_target": "front anamorphic lens ring"
+      },
+      "visuals": "Dark obsidian studio macro of a precision cinema prime lens with subtle volumetric teal and warm amber rim light.",
+      "lighting": "Low-key directional rim light from camera-right with controlled specular sweep.",
+      "graphics": [
+        {
+          "type": "eyebrow",
+          "copy": "ANTIGRAVITY AGENT SKILL",
+          "placement": "upper-left safe area",
+          "timing": "0.2-3.3 s",
+          "animation": "fade and short vertical rise"
+        },
+        {
+          "type": "headline",
+          "copy": "Stop prompting chaos. Direct every frame.",
+          "placement": "center-left safe area",
+          "timing": "0.4-3.3 s",
+          "animation": "masked reveal with staggered line settle"
+        }
+      ],
+      "transition_in": "fade from black",
+      "transition_out": "directional wipe and cross-dissolve",
+      "sound_cue": "warm sub impact with rising ambient pad and subtle shutter click",
+      "generation_method": "still-plus-compositing",
+      "continuity_constraints": [
+        "No generated text or numbers on lens housing",
+        "Maintain deep slate shadow base for >= 7:1 text contrast"
+      ],
+      "prompt": "Create a 16:9 dark studio macro photograph of a sleek matte-black cinema camera lens with subtle teal and warm amber edge reflections on dark obsidian glass. Leave the left half uncluttered and softly out of focus for typography. Controlled low-key studio lighting, realistic glass refraction, crisp anodized metal texture. Strictly no text, no letters, no numbers, no logos, no watermarks."
+    },
+    {
+      "id": "S02",
+      "purpose": "Product reveal and package anatomy",
+      "duration_seconds": 4.0,
+      "message": "Introduce Product Promo Video Studio and its modular skill package.",
+      "product_action": "Studio monolith stage glides smoothly while the modular package file tree assembles cleanly on screen.",
+      "framing": "Medium-wide studio architectural composition split left-title and right-package card.",
+      "camera": {
+        "move": "controlled arc",
+        "direction": "left to right",
+        "magnitude": "4% parallax drift with subtle 5% push-in",
+        "start_frame": "left-shifted monolithic studio light stage",
+        "end_frame": "centered balanced studio horizon",
+        "speed": "measured",
+        "easing": "ease-out",
+        "focus_target": "studio glass monolith plane"
+      },
+      "visuals": "Minimalist dark architectural studio stage with frosted dark-glass monolith planes, subtle slate grid floor, and teal/amber rim accents.",
+      "lighting": "Clean directional rim lighting with soft atmospheric depth gradient.",
+      "graphics": [
+        {
+          "type": "brand-lockup",
+          "copy": "PRODUCT PROMO VIDEO STUDIO / /product-promo-video-studio",
+          "placement": "left safe column",
+          "timing": "3.7-7.3 s",
+          "animation": "fade and slide settle"
+        },
+        {
+          "type": "architecture-card",
+          "copy": "SKILL.md, references/ (5 playbooks), assets/shotlist.schema.json, examples/sample-shotlist.json",
+          "placement": "right safe column",
+          "timing": "4.0-7.3 s",
+          "animation": "staggered tree row reveal"
+        }
+      ],
+      "transition_in": "directional wipe",
+      "transition_out": "smooth horizontal slide transition",
+      "sound_cue": "crisp transient accent and warm harmonic synth arpeggio",
+      "generation_method": "still-plus-compositing",
+      "continuity_constraints": [
+        "File tree paths must match actual repository files",
+        "Preserve 10% outer safe margin around right-side UI card"
+      ],
+      "prompt": "Create a 16:9 minimalist futuristic dark studio stage with matte slate floors, dark translucent smoked-glass vertical planes, and soft volumetric teal and warm amber rim lighting. Generous dark negative space across the frame for UI overlays. Architectural precision, clean studio reflections, no monitors, no text, no letters, no symbols, no watermarks."
+    },
+    {
+      "id": "S03",
+      "purpose": "Feature 1: Time-coded shot lists and camera language",
+      "duration_seconds": 4.0,
+      "message": "Plan purpose-built shots, camera paths, and timing using a validated JSON Schema before spending generation credits.",
+      "product_action": "Interactive storyboard timeline scrubbing playhead glides across four structured shots.",
+      "framing": "Medium studio rig background softened behind a crisp centered-wide timeline HUD.",
+      "camera": {
+        "move": "slow push-in",
+        "direction": "forward",
+        "magnitude": "7% dolly push-in",
+        "start_frame": "1.00x wide motion-control rig backdrop",
+        "end_frame": "1.07x centered shotlist timeline focus",
+        "speed": "measured",
+        "easing": "ease-in-out",
+        "focus_target": "shotlist timeline playhead"
+      },
+      "visuals": "Dark studio motorized cinema slider rail and soft bokeh lights in deep depth-of-field behind a crisp UI timeline card.",
+      "lighting": "Cool slate backlight with subtle warm gold highlight along the rail.",
+      "graphics": [
+        {
+          "type": "headline",
+          "copy": "PLAN SHOTS, NOT MONTAGES",
+          "placement": "upper safe bar",
+          "timing": "7.7-11.3 s",
+          "animation": "mask reveal"
+        },
+        {
+          "type": "timeline-hud",
+          "copy": "shotlist.schema.json (Draft 2020-12): S01 Hook / S02 Reveal / S03 Feature / S04 CTA with camera move tags",
+          "placement": "central safe frame",
+          "timing": "7.9-11.3 s",
+          "animation": "staggered card settle with animated playhead scrub"
+        }
+      ],
+      "transition_in": "horizontal slide",
+      "transition_out": "clean cut on motion",
+      "sound_cue": "subtle slider whoosh and soft timeline click ticks",
+      "generation_method": "still-plus-compositing",
+      "continuity_constraints": [
+        "Schema version label must accurately state Draft 2020-12",
+        "Every shot card uses documented camera move names"
+      ],
+      "prompt": "Create a 16:9 dark studio photography scene showing a precision motorized black aluminum camera slider track on a matte slate studio table, softly defocused background with gentle teal and amber studio practical lights. Clean shallow depth of field, high-contrast dark moody aesthetic. Strictly no text, no brand markings, no numbers, no logos."
+    },
+    {
+      "id": "S04",
+      "purpose": "Feature 2: Identity protection and deterministic post-production",
+      "duration_seconds": 4.5,
+      "message": "Lock product identity in source plates while rendering crisp copy, callouts, and audio deterministically in post.",
+      "product_action": "Three layered production plates slide into alignment as a clean compositing stack.",
+      "framing": "Wide layered perspective with subtle lateral camera tracking across planes.",
+      "camera": {
+        "move": "lateral slider",
+        "direction": "right",
+        "magnitude": "6% lateral parallax pan",
+        "start_frame": "left-anchored studio glass calibration planes",
+        "end_frame": "right-settled balanced compositing composition",
+        "speed": "measured",
+        "easing": "linear",
+        "focus_target": "compositing stack layers"
+      },
+      "visuals": "Dark calibrated studio optical glass layers and subtle teal light grid refractions over deep navy slate.",
+      "lighting": "Controlled edge illumination separating translucent glass planes.",
+      "graphics": [
+        {
+          "type": "headline",
+          "copy": "PROTECT IDENTITY. RENDER TEXT IN POST.",
+          "placement": "upper-left safe area",
+          "timing": "11.7-15.8 s",
+          "animation": "fade and rise"
+        },
+        {
+          "type": "callout-stack",
+          "copy": "01 Source Plate (locked brand & geometry) / 02 Camera & Lighting (12 cataloged moves) / 03 Deterministic Post (vector typography & audio)",
+          "placement": "center-wide safe frame",
+          "timing": "12.0-15.8 s",
+          "animation": "sequential layer slide-in and line draw"
+        }
+      ],
+      "transition_in": "cut on motion",
+      "transition_out": "smooth cross-dissolve",
+      "sound_cue": "three layered swish accents timed to card locks",
+      "generation_method": "still-plus-compositing",
+      "continuity_constraints": [
+        "12 camera moves matches exact count in camera-movement-catalog.md",
+        "Keep text legible on dark glass cards with crisp borders"
+      ],
+      "prompt": "Create a 16:9 dark abstract studio still showing three floating beveled smoked-glass plates arranged in stepped depth over a deep navy-charcoal surface, illuminated by subtle teal and warm amber edge light. Minimalist, clean, geometric precision. Strictly no text, no icons, no numbers, no UI graphics."
+    },
+    {
+      "id": "S05",
+      "purpose": "Proof: Quality control and technical validation",
+      "duration_seconds": 3.5,
+      "message": "Audit frames, continuity, copy legibility, audio mix, and video specs before delivery.",
+      "product_action": "Five verification checks sequentially lock in green-teal alongside live technical spec pills.",
+      "framing": "Medium-wide studio calibration aesthetic with centered checklist panel.",
+      "camera": {
+        "move": "pull-back reveal",
+        "direction": "backward",
+        "magnitude": "8% smooth dolly pull-back",
+        "start_frame": "1.08x tighter centered panel",
+        "end_frame": "1.00x full studio frame with spec footer",
+        "speed": "measured",
+        "easing": "ease-out",
+        "focus_target": "QC checklist panel"
+      },
+      "visuals": "Minimalist dark post-production suite background with soft teal and amber ambient bounce.",
+      "lighting": "Even soft studio ambient glow with crisp panel rim accent.",
+      "graphics": [
+        {
+          "type": "headline",
+          "copy": "VERIFY BEFORE DELIVERY",
+          "placement": "upper safe area",
+          "timing": "16.2-19.3 s",
+          "animation": "fade and settle"
+        },
+        {
+          "type": "checklist",
+          "copy": "Product fidelity / Camera coherence / Deterministic copy / Stereo audio mix / Honest fallback labeling",
+          "placement": "center safe frame",
+          "timing": "16.4-19.3 s",
+          "animation": "sequential checkmark illumination"
+        }
+      ],
+      "transition_in": "clean dissolve",
+      "transition_out": "smooth dissolve to hero end card",
+      "sound_cue": "soft harmonic ticks on checks plus subtle rising swell",
+      "generation_method": "still-plus-compositing",
+      "continuity_constraints": [
+        "Every checklist item traces directly to references/quality-control-checklist.md",
+        "Technical spec badge reflects actual output (1920x1080, 30fps, H.264, AAC)"
+      ],
+      "prompt": "Create a 16:9 dark minimalist post-production studio backdrop featuring subtle out-of-focus brushed anodized aluminum surfaces and gentle teal-amber ambient lighting gradient. Very clean, quiet, dark negative space across the center for crisp UI overlays. Strictly no text, no screens with letters, no logos."
+    },
+    {
+      "id": "S06",
+      "purpose": "Brand close and actionable install CTA",
+      "duration_seconds": 4.5,
+      "message": "Install product-promo-video-studio from RajsProjects/antigravity-skills in one command.",
+      "product_action": "Hero brand lockup, live terminal install bar, and GitHub CTA settle stably for comfortable reading.",
+      "framing": "Centered hero end-card composition inside generous safe margins.",
+      "camera": {
+        "move": "slow push-in",
+        "direction": "forward",
+        "magnitude": "4% gentle push-in settling before hold",
+        "start_frame": "1.00x full hero studio stage",
+        "end_frame": "1.04x centered CTA focus",
+        "speed": "slow",
+        "easing": "ease-out",
+        "focus_target": "terminal install command bar"
+      },
+      "visuals": "Consistent dark architectural studio stage from S02 with balanced teal and warm amber glow behind centered typography.",
+      "lighting": "Warm center backlight framing the brand lockup and CTA pill.",
+      "graphics": [
+        {
+          "type": "brand-lockup",
+          "copy": "PRODUCT PROMO VIDEO STUDIO",
+          "placement": "upper-center safe area",
+          "timing": "19.7-24.0 s",
+          "animation": "fade and settle"
+        },
+        {
+          "type": "cta",
+          "copy": "npx skills add RajsProjects/antigravity-skills --skill product-promo-video-studio -a antigravity -g",
+          "placement": "center safe area",
+          "timing": "20.0-24.0 s",
+          "animation": "short rise and settle"
+        },
+        {
+          "type": "repository-link",
+          "copy": "github.com/RajsProjects/antigravity-skills  |  MIT License",
+          "placement": "lower-center safe area",
+          "timing": "20.3-24.0 s",
+          "animation": "fade in and hold"
+        }
+      ],
+      "transition_in": "clean dissolve",
+      "transition_out": "hold and fade to black",
+      "sound_cue": "resolved warm tonic chord with soft sub decay and clean fade",
+      "generation_method": "still-plus-compositing",
+      "continuity_constraints": [
+        "Exact install command and GitHub URL verified in RajsProjects/antigravity-skills",
+        "Hold CTA completely readable for final >= 2.5 seconds",
+        "Include honest pipeline disclosure note in lower safe margin"
+      ],
+      "prompt": "Reuse and subtly reframe the dark minimalist architectural studio stage from S02."
+    }
+  ]
+}

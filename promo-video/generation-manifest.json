@@ -1,0 +1,26 @@
+{
+  "project": "product-promo-video-studio",
+  "pipeline": "generated-text-free-keyframe-plates + brown-cream-black-grade + 2.5d-compositing + deterministic-post-production",
+  "color_theme": "brown, cream (creme), and black",
+  "image_generator": "Antigravity image-generator subagent (gemini-nano-banana-3)",
+  "plates": [
+    "assets\\plates\\plate_01_lens_hook.png",
+    "assets\\plates\\plate_02_studio_stage.png",
+    "assets\\plates\\plate_03_motion_rig.png",
+    "assets\\plates\\plate_04_compositing_layers.png",
+    "assets\\plates\\plate_05_qc_darkroom.png"
+  ],
+  "audio": "assets\\audio\\soundtrack.wav",
+  "render": {
+    "mp4": "renders\\product_promo_video_studio_launch_1080p.mp4",
+    "thumbnail": "renders\\thumbnail_1080p.png",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 720,
+    "duration_seconds": 24.0,
+    "video_codec": "libx264 (CRF 16, preset slow, yuv420p, High profile)",
+    "audio_codec": "aac 192k 48kHz stereo",
+    "render_seconds": 466.64
+  }
+}

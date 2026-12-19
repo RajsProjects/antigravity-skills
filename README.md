@@ -8,6 +8,14 @@ A collection of reusable [Agent Skills](https://agentskills.io/home) for **Googl
 | --- | --- | --- |
 | [`product-promo-video-studio`](skills/product-promo-video-studio/) | Plan and produce promotional videos for physical or digital products with structured storyboards, camera language, AI video prompt blueprints, deterministic motion graphics, audio direction, rendering, and QA checklists. | [`skills/product-promo-video-studio/SKILL.md`](skills/product-promo-video-studio/SKILL.md) |
 
+## Demo Video
+
+A 24-second 1080p launch promo created with `product-promo-video-studio` (brown, cream, and black theme; generated text-free keyframe plates, 2.5D motion compositing, deterministic typography, synthesized stereo audio, and FFmpeg encoding):
+
+[![Product Promo Video Studio Launch Promo](promo-video/renders/thumbnail_1080p.png)](promo-video/renders/product_promo_video_studio_launch_1080p.mp4)
+
+Editable source files live in [`promo-video/`](promo-video/) (`creative-brief.md`, `shotlist.json`, `build_promo.py`, `audio_synth.py`, and `generation-manifest.json`).
+
 ## Installation
 
 ### Option 1: Skills CLI (`npx skills`)
